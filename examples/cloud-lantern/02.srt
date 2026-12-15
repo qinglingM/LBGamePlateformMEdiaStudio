@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+Can I beat my first launch?
+
+2
+00:00:02,000 --> 00:00:11,000
+Roll the ball to build speed.
+
+3
+00:00:11,000 --> 00:00:17,000
+Higher on try two?
+
+4
+00:00:17,000 --> 00:00:20,000
+Your turn!

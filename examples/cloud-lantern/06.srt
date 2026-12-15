@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+Roll. Speed up. Release.
+
+2
+00:00:02,000 --> 00:00:08,000
+Roll the ball to build speed.
+
+3
+00:00:08,000 --> 00:00:12,000
+Let the lantern fly.
+
+4
+00:00:12,000 --> 00:00:15,000
+Try it yourself.

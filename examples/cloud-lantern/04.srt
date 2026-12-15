@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+Did I let go too soon?
+
+2
+00:00:02,000 --> 00:00:08,000
+Roll the ball to build speed.
+
+3
+00:00:08,000 --> 00:00:12,000
+Let's try that again.
+
+4
+00:00:12,000 --> 00:00:15,000
+What would you do?
