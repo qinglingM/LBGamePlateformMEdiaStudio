@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+It starts with one stone.
+
+2
+00:00:02,000 --> 00:00:06,000
+Tap to drop a moonstone.
+
+3
+00:00:06,000 --> 00:00:09,000
+One stone at a time.
+
+4
+00:00:09,000 --> 00:00:12,000
+See the difference?
