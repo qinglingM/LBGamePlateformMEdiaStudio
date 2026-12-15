@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+Why does this club bend?
+
+2
+00:00:02,000 --> 00:00:08,000
+Swing the three-link club.
+
+3
+00:00:08,000 --> 00:00:12,000
+Watch all three links.
+
+4
+00:00:12,000 --> 00:00:15,000
+Where would your ball stop?

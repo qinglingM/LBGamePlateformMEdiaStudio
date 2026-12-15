@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+Does rolling through count?
+
+2
+00:00:02,000 --> 00:00:08,000
+Swing the three-link club.
+
+3
+00:00:08,000 --> 00:00:12,000
+Check the final spot.
+
+4
+00:00:12,000 --> 00:00:15,000
+What would you do?
