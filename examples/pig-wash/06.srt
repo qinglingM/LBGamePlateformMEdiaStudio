@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+Two moves for bath time.
+
+2
+00:00:02,000 --> 00:00:08,000
+Hold and sweep to rinse.
+
+3
+00:00:08,000 --> 00:00:12,000
+Now check both sides.
+
+4
+00:00:12,000 --> 00:00:15,000
+Try it yourself.

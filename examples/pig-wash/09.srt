@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+Why add a rotate button?
+
+2
+00:00:02,000 --> 00:00:11,000
+Hold and sweep to rinse.
+
+3
+00:00:11,000 --> 00:00:17,000
+A new angle changes it.
+
+4
+00:00:17,000 --> 00:00:20,000
+Try it at full speed.
