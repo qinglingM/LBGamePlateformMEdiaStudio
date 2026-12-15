@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+What changes if I move it?
+
+2
+00:00:02,000 --> 00:00:11,000
+Arrange a tiny scene.
+
+3
+00:00:11,000 --> 00:00:17,000
+Centre or side?
+
+4
+00:00:17,000 --> 00:00:20,000
+Try it at full speed.

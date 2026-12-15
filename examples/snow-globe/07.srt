@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,000
+An empty globe, then this.
+
+2
+00:00:02,000 --> 00:00:06,000
+Arrange a tiny scene.
+
+3
+00:00:06,000 --> 00:00:09,000
+A world in miniature.
+
+4
+00:00:09,000 --> 00:00:12,000
+See the difference?
